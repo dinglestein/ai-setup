@@ -35,7 +35,7 @@ cd ai-setup
 
 ## Skill stack
 
-The third-party skills this setup uses. They aren't in this repo; install them from their authors to get the same stack. `.install-skills.ps1` installs the GitHub ones in one go.
+The third-party skills this setup uses. They aren't in this repo; install them from their authors to get the same stack. `.\install-skills.ps1` installs the GitHub ones in one go.
 
 | Source | Licence | Skills |
 | --- | --- | --- |
