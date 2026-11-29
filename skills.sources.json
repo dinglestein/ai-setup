@@ -1,0 +1,51 @@
+{
+  "$comment": "Third-party skills this setup uses. They are installed from their own repos by install-skills.ps1, never copied into this repo.",
+  "github": [
+    {
+      "repo": "mattpocock/skills",
+      "license": "MIT",
+      "skills": [
+        "ask-matt", "codebase-design", "diagnosing-bugs", "domain-modeling", "git-guardrails-claude-code",
+        "grill-me", "grill-with-docs", "grilling", "handoff", "implement", "implement-spec",
+        "improve-codebase-architecture", "migrate-to-shoehorn", "pr", "prototype", "research", "retro",
+        "scaffold-exercises", "setup-matt-pocock-skills", "setup-pre-commit", "tdd", "teach",
+        "to-questionnaire", "to-spec", "to-tickets", "triage", "wait-what", "wayfinder", "wizard",
+        "writing-for-agents"
+      ]
+    },
+    { "repo": "vercel-labs/agent-browser", "license": "Apache-2.0", "skills": ["agent-browser"] },
+    { "repo": "vercel-labs/skills", "license": "MIT", "skills": ["find-skills"] },
+    { "repo": "remotion-dev/skills", "license": "see repo", "skills": ["remotion-best-practices"] },
+    { "repo": "cloudflare/security-audit-skill", "license": "MIT", "skills": ["security-audit"] },
+    { "repo": "jmanico/grim-prompter", "license": "MIT", "skills": ["threat-model"] },
+    { "repo": "pbakaus/impeccable", "license": "Apache-2.0", "skills": ["impeccable"] },
+    {
+      "repo": "safishamsi/graphify",
+      "license": "Apache-2.0",
+      "skills": ["graphify"],
+      "note": "The skill installs its CLI on first run with: uv tool install graphifyy"
+    }
+  ],
+  "manual": [
+    {
+      "skills": [
+        "animate", "animation-accessibility", "animation-performance", "animation-vocabulary",
+        "css-animations", "debug-animation", "find-animation-opportunities", "gesture-ui",
+        "improve-animations", "motion-brief", "motion-react", "pick-ui-library", "review-animations",
+        "scroll-animations"
+      ],
+      "source": "https://animations.dev",
+      "note": "From the Animations on the Web course. Not redistributable; get them from the course."
+    },
+    { "skills": ["hallmark"], "license": "MIT", "note": "Install from its authors; not vendored here." },
+    { "skills": ["anatomy"], "license": "MIT", "note": "Install from its author; not vendored here." },
+    { "skills": ["frontend-guidelines"], "source": "https://github.com/bendc/frontend-guidelines", "note": "A skill wrapper around bendc's guidelines." }
+  ],
+  "plugins": {
+    "$comment": "Claude Code plugins, already registered in claude/settings.json (extraKnownMarketplaces + enabledPlugins).",
+    "loop-agents@loop-agents": "dinglestein/loop-agents",
+    "unslop@heydamir": "heydamir/unslop",
+    "rea-video@rea-video": "JuneYaooo/rea-video",
+    "cli-anything@cli-anything": "HKUDS/CLI-Anything"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "New Blog Post"
+  short_description: "Create or update a repo blog post"
+  default_prompt: "Use $new-blog-post to add or update a blog post in this repo."

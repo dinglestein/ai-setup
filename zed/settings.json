@@ -1,0 +1,204 @@
+// Zed settings
+{
+  "project_panel": {
+    "dock": "right",
+  },
+  "outline_panel": {
+    "dock": "right",
+  },
+  "collaboration_panel": {
+    "dock": "right",
+  },
+  "git_panel": {
+    "dock": "right",
+  },
+
+  "auto_update_extensions": {
+    "colored-zed-icons-theme": false,
+  },
+
+  "agent_servers": {
+    "opencode": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "default_config_options": {
+        "effort": "high",
+        "fast": false,
+        "model": "opus",
+        "mode": "bypassPermissions"
+      },
+      "type": "registry",
+    },
+    "codex-acp": {
+      "type": "registry",
+    },
+  },
+
+  "unnecessary_code_fade": 0.3,
+  "selection_highlight": true,
+
+  "context_servers": {
+    "mcp-server-puppeteer": {
+      "enabled": true,
+      "remote": false,
+      "settings": {},
+    },
+    "mcp-server-github": {
+      "enabled": false,
+      "remote": false,
+      "settings": {
+        "github_personal_access_token": "GITHUB_PERSONAL_ACCESS_TOKEN",
+      },
+    },
+    "postgres-context-server": {
+      "enabled": true,
+      "remote": false,
+      "settings": {},
+    },
+  },
+
+  "language_models": {
+    "openai_compatible": {
+      "Z.ai": {
+        "api_url": "https://api.z.ai/api/coding/paas/v4",
+        "available_models": [
+          {
+            "name": "glm-5",
+            "display_name": "GLM-5",
+            "max_tokens": 200000,
+            "max_output_tokens": 128000,
+            "max_completion_tokens": 128000,
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "parallel_tool_calls": true,
+              "prompt_cache_key": true,
+            },
+          },
+          {
+            "name": "glm-5-turbo",
+            "display_name": "GLM-5 Turbo",
+            "max_tokens": 200000,
+            "max_output_tokens": 128000,
+            "max_completion_tokens": 128000,
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "parallel_tool_calls": true,
+              "prompt_cache_key": true,
+            },
+          },
+          {
+            "name": "glm-5.1",
+            "display_name": "GLM-5.1",
+            "max_tokens": 200000,
+            "max_output_tokens": 128000,
+            "max_completion_tokens": 128000,
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "parallel_tool_calls": true,
+              "prompt_cache_key": true,
+            },
+          },
+          {
+            "name": "glm-4.7",
+            "display_name": "GLM-4.7",
+            "max_tokens": 200000,
+            "max_output_tokens": 128000,
+            "max_completion_tokens": 128000,
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "parallel_tool_calls": true,
+              "prompt_cache_key": true,
+            },
+          },
+        ],
+      },
+    },
+
+    "google": {
+      "available_models": [
+        {
+          "name": "gemini-3.1-pro-preview",
+          "display_name": "Gemini 3.1 Pro (Preview)",
+          "max_tokens": 1048576,
+        },
+        {
+          "name": "gemini-3-pro-preview",
+          "display_name": "Gemini 3 Pro",
+          "max_tokens": 1048576,
+        },
+        {
+          "name": "gemini-3-flash-preview",
+          "display_name": "Gemini 3 Flash",
+          "max_tokens": 1048576,
+        },
+        {
+          "name": "gemini-1.5-pro-latest",
+          "display_name": "Gemini 1.5 Pro (2M Context)",
+          "max_tokens": 2097152,
+        },
+      ],
+    },
+  },
+
+  "wsl_connections": [],
+
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+  },
+
+  "base_keymap": "VSCode",
+
+  "minimap": {
+    "show": "auto",
+  },
+
+  "file_types": {},
+  "soft_wrap": "editor_width",
+  "icon_theme": "Catppuccin Mocha",
+
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Tokyo Night",
+  },
+
+  "agent": {
+    "default_model": {
+      "provider": "Z.ai",
+      "model": "glm-5",
+    },
+    "inline_alternatives": [
+      {
+        "provider": "Z.ai",
+        "model": "glm-5-turbo",
+      },
+      {
+        "provider": "Z.ai",
+        "model": "glm-5.1",
+      },
+      {
+        "provider": "Z.ai",
+        "model": "glm-4.7",
+      },
+    ],
+    "tool_permissions": {
+      "default": "allow",
+    },
+    "single_file_review": false,
+    "play_sound_when_agent_done": "never",
+    "message_editor_min_lines": 4,
+    "use_modifier_to_send": false,
+    "expand_edit_card": true,
+    "expand_terminal_card": true,
+    "enable_feedback": true,
+  },
+}
