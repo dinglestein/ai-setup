@@ -33,6 +33,37 @@ cd ai-setup
 
 `apply.ps1 -Only claude,skills` or `-Skip vscode` to take part of it. Quit Claude Code, Codex, Zed and VS Code first.
 
+## Skill stack
+
+The third-party skills this setup uses. They aren't in this repo; install them from their authors to get the same stack. `.install-skills.ps1` installs the GitHub ones in one go.
+
+| Source | Licence | Skills |
+| --- | --- | --- |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `ask-matt`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `git-guardrails-claude-code`, `grill-me`, `grill-with-docs`, `grilling`, `handoff`, `implement`, `implement-spec`, `improve-codebase-architecture`, `migrate-to-shoehorn`, `pr`, `prototype`, `research`, `retro`, `scaffold-exercises`, `setup-matt-pocock-skills`, `setup-pre-commit`, `tdd`, `teach`, `to-questionnaire`, `to-spec`, `to-tickets`, `triage`, `wait-what`, `wayfinder`, `wizard`, `writing-for-agents` |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | `agent-browser` |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | `find-skills` |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | see repo | `remotion-best-practices` |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | `security-audit` |
+| [jmanico/grim-prompter](https://github.com/jmanico/grim-prompter) | MIT | `threat-model` |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | `impeccable` |
+| [safishamsi/graphify](https://github.com/safishamsi/graphify) | Apache-2.0 | `graphify` <br>The skill installs its CLI on first run with: uv tool install graphifyy |
+
+Install one source by hand: `npx skills add <owner/repo> --skill <name> --global`
+
+**Not installable by script**
+
+- `animate`, `animation-accessibility`, `animation-performance`, `animation-vocabulary`, `css-animations`, `debug-animation`, `find-animation-opportunities`, `gesture-ui`, `improve-animations`, `motion-brief`, `motion-react`, `pick-ui-library`, `review-animations`, `scroll-animations`: [animations.dev](https://animations.dev). From the Animations on the Web course. Not redistributable; get them from the course.
+- `hallmark`: source not recorded (MIT). Install from its authors; not vendored here.
+- `anatomy`: source not recorded (MIT). Install from its author; not vendored here.
+- `frontend-guidelines`: [github.com/bendc/frontend-guidelines](https://github.com/bendc/frontend-guidelines). A skill wrapper around bendc's guidelines.
+
+**Claude Code plugins** (already registered in `claude/settings.json`)
+
+- `loop-agents@loop-agents`: [dinglestein/loop-agents](https://github.com/dinglestein/loop-agents)
+- `unslop@heydamir`: [heydamir/unslop](https://github.com/heydamir/unslop)
+- `rea-video@rea-video`: [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)
+- `cli-anything@cli-anything`: [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
 ## How the scripts keep secrets out
 
 - `capture.ps1` replaces every API key or token it finds with a `__SECRET:name__` placeholder and writes the real values to `secrets.local.json`, which is gitignored. `apply.ps1` fills the placeholders back in from that file.
